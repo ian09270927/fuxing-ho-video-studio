@@ -1,0 +1,16 @@
+{
+  "brand": "福星何大師",
+  "author": "福星何大師",
+  "studio": "福星何大師｜品牌影片實作室",
+  "personalSlogan": "我是你的福星何大師，讓我成為你的專屬國師。",
+  "businessSlogan": "用 AI 創造未來，用命理掌握方向。",
+  "colors": {"primary": "#123B79", "deep": "#081C3D", "gold": "#D5AB58", "paper": "#F7F8FA", "mutedOnDark": "#B7C9E3", "mutedOnLight": "#526780"},
+  "example": {
+    "heroTitle": "一張產品圖，\n做成一支影片。",
+    "heroSubtitle": "跟著何大師，把創意做出來。",
+    "detailTitle": "看得懂。\n做得到。",
+    "detailSubtitle": "從選題到成片，\n帶你完成一件作品。",
+    "outroTitle": "福星何大師",
+    "outroSubtitle": "用 AI 創造未來"
+  }
+}

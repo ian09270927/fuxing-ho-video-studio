@@ -1,0 +1,23 @@
+{
+  "name": "fuxing-ho-brand-mug",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "check": "tsc --noEmit",
+    "prepare-media": "node ../../scripts/prepare-example.mjs",
+    "render": "node render.mjs video",
+    "stills": "node render.mjs stills"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.484",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.484"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "typescript": "6.0.3"
+  },
+  "author": "福星何大師"
+}

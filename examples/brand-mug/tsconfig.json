@@ -1,0 +1,9 @@
+// Modified for 福星何大師: enable generated local brand JSON. See ../../NOTICE.
+{
+  "compilerOptions": {
+    "target": "ES2022", "lib": ["ES2022", "DOM"], "jsx": "react-jsx",
+    "module": "ESNext", "moduleResolution": "bundler", "strict": true,
+    "esModuleInterop": true, "skipLibCheck": true, "noEmit": true, "resolveJsonModule": true
+  },
+  "include": ["src", "remotion.config.ts"]
+}

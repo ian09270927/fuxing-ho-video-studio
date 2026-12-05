@@ -1,0 +1,21 @@
+福星何大師｜品牌影片實作室
+Brand adaptation, Traditional Chinese teaching workflow and example packaging:
+2026 福星何大師.
+
+This project incorporates and adapts portions of:
+video-shotcraft — https://github.com/Vincentwei1021/video-shotcraft
+Upstream revision: c358f0c84e17d731fd4b16a96b4389675c8dc4bd
+Copyright 2026 Wei Yihao.
+Licensed under the Apache License, Version 2.0; see LICENSE.
+
+Adapted portions: four shot recipes and animation timing used in
+examples/brand-mug/src/Main.tsx; Motion.tsx utility copied from the upstream
+demos/_fixtures/Motion.tsx; Remotion example project configuration.
+Modified files carry adaptation notices. Original licenses and attribution
+are retained. 福星何大師 identifies the custom brand workflow and does not
+replace the copyright holder of the upstream work or imply endorsement.
+
+Music, sounds, fonts and generated images have separate terms and provenance.
+See docs/素材與授權.md. Downloaded music and proprietary system fonts are
+excluded from the repository. Brand names and identity assets are not granted
+as third-party trademarks by the upstream source-code license.

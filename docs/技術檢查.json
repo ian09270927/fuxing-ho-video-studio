@@ -1,0 +1,65 @@
+{
+  "videos": [
+    {
+      "file": "fuxing-ho-brand-mug-v1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 720,
+      "duration": 24.0,
+      "channels": 2,
+      "sample_rate": "48000",
+      "decode": "pass",
+      "lufs": -19.78,
+      "true_peak_dbtp": -5.73
+    },
+    {
+      "file": "fuxing-ho-brand-mug-no-bgm-v1.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 720,
+      "duration": 24.0,
+      "channels": 2,
+      "sample_rate": "48000",
+      "decode": "pass",
+      "lufs": -27.49,
+      "true_peak_dbtp": -7.48
+    }
+  ],
+  "human_listening": "not_run",
+  "audio_sync": [
+    {
+      "action": "杯子抬升",
+      "offset_frames": 0.0013,
+      "peak_distance_from_action_frames": 0.205
+    },
+    {
+      "action": "杯子落位",
+      "offset_frames": 0.0,
+      "peak_distance_from_action_frames": -0.2012
+    },
+    {
+      "action": "切入細節",
+      "offset_frames": 0.0,
+      "peak_distance_from_action_frames": 0.2037
+    },
+    {
+      "action": "四格首個細節入場",
+      "offset_frames": 0.0012,
+      "peak_distance_from_action_frames": 0.205
+    },
+    {
+      "action": "杯耳取景推近",
+      "offset_frames": -0.0012,
+      "peak_distance_from_action_frames": 0.2025
+    },
+    {
+      "action": "環形標誌收束",
+      "offset_frames": 0.0013,
+      "peak_distance_from_action_frames": 0.205
+    }
+  ],
+  "same_video_bitstream": true,
+  "video_sha256": "SHA256=cb3ea25ee24d634083b6de417d5a07209b0f4c6396a88f455aaee4ec8db9e78b"
+}

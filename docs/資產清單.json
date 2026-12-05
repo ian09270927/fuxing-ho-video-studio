@@ -1,0 +1,22 @@
+[
+  {
+    "path": "examples/brand-mug/public/mug.png",
+    "sha256": "d422b7075143418447e1e2c9ebd401fc240bbf29588815dd497b575ae90122eb",
+    "bytes": 1152139
+  },
+  {
+    "path": "examples/brand-mug/public/audio/sfx/fs-568758.mp3",
+    "sha256": "1204d8c41d7ebe09365b44b15ed4c2d9be47069ec9b3a2cc9f9015dd03bfd4d8",
+    "bytes": 17856
+  },
+  {
+    "path": "examples/brand-mug/public/audio/sfx/fs-878248.mp3",
+    "sha256": "139400a14b62ba2dc238edfd7c8eed5e7710861cdbe8b1288670d8fb0b93a6b8",
+    "bytes": 7968
+  },
+  {
+    "path": "examples/brand-mug/public/fonts/OFL.txt",
+    "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+    "bytes": 4388
+  }
+]

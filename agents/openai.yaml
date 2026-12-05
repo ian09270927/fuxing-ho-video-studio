@@ -1,0 +1,4 @@
+interface:
+  display_name: "福星何大師｜品牌影片實作室"
+  short_description: "以福星何大師的藍白金風格，製作看得懂、做得到的產品、教學與科普影片"
+  default_prompt: "使用 $fuxing-ho-video-studio，把這個主題做成福星何大師風格的影片，交付成片、工程和台灣繁中製作流程。"

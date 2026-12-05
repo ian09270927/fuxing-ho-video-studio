@@ -1,0 +1,33 @@
+{
+  "tolerance": 2,
+  "frames": [
+    {
+      "frame": 98,
+      "bad": 0,
+      "total": 2073600,
+      "max_channel_difference": 0,
+      "pass": true
+    },
+    {
+      "frame": 335,
+      "bad": 0,
+      "total": 2073600,
+      "max_channel_difference": 0,
+      "pass": true
+    },
+    {
+      "frame": 440,
+      "bad": 0,
+      "total": 2073600,
+      "max_channel_difference": 0,
+      "pass": true
+    },
+    {
+      "frame": 640,
+      "bad": 0,
+      "total": 2073600,
+      "max_channel_difference": 0,
+      "pass": true
+    }
+  ]
+}
